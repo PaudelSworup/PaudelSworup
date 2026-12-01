@@ -67,16 +67,16 @@ I'm an Android Developer at [**Veel**](https://play.google.com/store/apps/detail
 <!--START_SECTION:waka-->
 
 ```txt
-From: 26 October 2025 - To: 29 November 2026
+From: 26 October 2025 - To: 30 November 2026
 
-Total Time: 1,501 hrs 46 mins
+Total Time: 1,508 hrs 7 mins
 
-Kotlin                 1,369 hrs 18 mins     ██████████████████████▓░░   91.05 %
-Java                   55 hrs 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 %
-GraphQL                48 hrs 14 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.21 %
-XML                    11 hrs 23 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.76 %
-TypeScript             4 hrs 35 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 %
-TOML                   4 hrs 14 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
+Kotlin                 1,374 hrs 57 mins     ██████████████████████▓░░   91.04 %
+Java                   55 hrs 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 %
+GraphQL                48 hrs 50 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.23 %
+XML                    11 hrs 23 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.75 %
+TypeScript             4 hrs 35 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
+TOML                   4 hrs 17 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
 Java Properties        3 hrs 31 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 %
 Properties             2 hrs 12 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 %
 ```
