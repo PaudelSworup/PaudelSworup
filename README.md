@@ -1,4 +1,5 @@
- <img src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e" />
+<img width="900" height="480" alt="android_dev" src="https://github.com/user-attachments/assets/5573b1dd-5138-47a1-bacd-419891803983" />
+<!--<img src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e" />!-->
 
 # Hello and Namaste, It's Me Sworup Kc from Nepal! 👋
 
