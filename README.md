@@ -68,7 +68,7 @@ I'm an Android Developer at [**Veel**](https://play.google.com/store/apps/detail
 <!--START_SECTION:waka-->
 
 ```txt
-From: 26 October 2025 - To: 06 December 2026
+From: 26 October 2025 - To: 07 December 2026
 
 Total Time: 1,523 hrs 3 mins
 
